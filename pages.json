@@ -1,0 +1,81 @@
+{
+  "pages": [
+    {
+      "path": "pages/home/index",
+      "style": {
+        "navigationBarTitleText": "首页",
+        "navigationStyle": "custom",
+        "backgroundColor": "#F8F8FA"
+      }
+    },
+    {
+      "path": "pages/plan/index",
+      "style": {
+        "navigationBarTitleText": "计划",
+        "navigationStyle": "custom",
+        "backgroundColor": "#F8F8FA"
+      }
+    },
+    {
+      "path": "pages/record/index",
+      "style": {
+        "navigationBarTitleText": "记录",
+        "navigationStyle": "custom",
+        "backgroundColor": "#F8F8FA"
+      }
+    },
+    {
+      "path": "pages/data/index",
+      "style": {
+        "navigationBarTitleText": "数据",
+        "navigationStyle": "custom",
+        "backgroundColor": "#F8F8FA"
+      }
+    },
+    {
+      "path": "pages/profile/index",
+      "style": {
+        "navigationBarTitleText": "我的",
+        "navigationStyle": "custom",
+        "backgroundColor": "#F8F8FA"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "轻盈计划",
+    "navigationBarBackgroundColor": "#FFFFFF",
+    "backgroundColor": "#F8F8FA",
+    "app-plus": {
+      "background": "#F8F8FA"
+    }
+  },
+  "tabBar": {
+    "custom": true,
+    "color": "#B8B8C2",
+    "selectedColor": "#FF5C8A",
+    "backgroundColor": "#FFFFFF",
+    "list": [
+      {
+        "pagePath": "pages/home/index",
+        "text": "首页"
+      },
+      {
+        "pagePath": "pages/plan/index",
+        "text": "计划"
+      },
+      {
+        "pagePath": "pages/record/index",
+        "text": "记录"
+      },
+      {
+        "pagePath": "pages/data/index",
+        "text": "数据"
+      },
+      {
+        "pagePath": "pages/profile/index",
+        "text": "我的"
+      }
+    ]
+  }
+}

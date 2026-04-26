@@ -1,0 +1,96 @@
+// =============================================
+// 苹果级减肥APP - 全局主题变量
+// =============================================
+
+// 主色调
+$color-primary: #FF5C8A;
+$color-primary-light: #FF8FB1;
+$color-primary-gradient-start: #FF6B95;
+$color-primary-gradient-end: #FF8FB1;
+
+// 背景色
+$color-bg: #F8F8FA;
+$color-card: #FFFFFF;
+$color-pink-bg: #FFF4F7;
+
+// 文字颜色
+$color-text-primary: #111111;
+$color-text-body: #666666;
+$color-text-hint: #A0A0A0;
+
+// 功能色
+$color-success: #34C759;
+$color-warning: #FFB340;
+$color-danger: #FF6B6B;
+$color-sleep: #8E7CFF;
+$color-water: #6BA8FF;
+
+// 边框
+$color-border: #EFEFF4;
+
+// Tab
+$color-tab-active: #FF5C8A;
+$color-tab-inactive: #B8B8C2;
+
+// 圆角
+$radius-large: 24rpx;
+$radius-medium: 18rpx;
+$radius-small: 12rpx;
+$radius-button: 32rpx;
+$radius-full: 9999rpx;
+
+// 间距
+$spacing-page: 32rpx;
+$spacing-card-inner: 28rpx;
+$spacing-module: 24rpx;
+$spacing-item: 16rpx;
+
+// 阴影
+$shadow-card: 0 4rpx 24rpx rgba(0, 0, 0, 0.06);
+$shadow-card-hover: 0 8rpx 32rpx rgba(0, 0, 0, 0.10);
+
+// TabBar 高度
+$tab-bar-height: 120rpx;
+
+// 顶部状态栏（小程序/App 兼容）
+$status-bar-height: 44px;
+
+// 主渐变
+@mixin gradient-primary {
+  background: linear-gradient(135deg, $color-primary-gradient-start, $color-primary-gradient-end);
+}
+
+// 卡片基础样式
+@mixin card-base($radius: $radius-large) {
+  background: $color-card;
+  border-radius: $radius;
+  box-shadow: $shadow-card;
+  padding: $spacing-card-inner;
+}
+
+// 文字截断
+@mixin text-ellipsis {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+// flex 居中
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+// flex 行布局
+@mixin flex-row {
+  display: flex;
+  align-items: center;
+}
+
+// flex 两端对齐
+@mixin flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
